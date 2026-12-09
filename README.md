@@ -1,4 +1,4 @@
-# Portafolio — Maykel Chapman / Nexora Labs
+# ARVION DIGITAL SYSTEM — Sitio corporativo
 
 Sitio estático de una sola página. Sin build step, sin dependencias — es
 HTML y CSS puros, así que sirve en cualquier hosting.
