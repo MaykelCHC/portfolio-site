@@ -8,7 +8,7 @@
 <link rel="alternate" hreflang="es" href="index.html">
 <link rel="alternate" hreflang="en" href="en/index.html">
 <link rel="alternate" hreflang="x-default" href="index.html">
-<meta name="theme-color" content="#0E131B">
+<meta name="theme-color" content="#121310">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ARVION DIGITAL SYSTEM — Productos digitales y software a medida">
 <meta property="og:description" content="Productos digitales propios, software a medida, IA e integración tecnológica.">
@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="ARVION DIGITAL SYSTEM — Productos digitales y software a medida">
 <meta name="twitter:description" content="Productos digitales propios, software a medida, IA e integración tecnológica.">
 <!-- Provisional initial favicon; not the final brand mark. -->
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230E131B'/%3E%3Cpath d='M28 27 L50 73 L72 27' stroke='%232F5BDC' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23121310'/%3E%3Cpath d='M28 27 L50 73 L72 27' stroke='%23986044' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -41,6 +41,13 @@
 </header>
 <main id="main-content">
   <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-code-field" aria-hidden="true">
+      <pre class="hero-code-fragment hero-code-fragment-one"><code><span>01</span> const brief = listen(client);
+<span>02</span> const workflow = mapNeeds(brief);
+<span>03</span> return buildForPeople(workflow);</code></pre>
+      <pre class="hero-code-fragment hero-code-fragment-two"><code><span>04</span> product.learnFromFeedback();
+<span>05</span> systems.connect({ purpose: "real work" });</code></pre>
+    </div>
     <div class="hero-grid">
       <div class="hero-copy">
         <span class="eyebrow">Compañía tecnológica internacional · Productos y software</span>
@@ -50,6 +57,10 @@
           <a class="btn btn-primary" href="#products">Ver productos</a>
           <a class="btn btn-secondary" href="#contact">Hablemos</a>
         </div>
+        <button class="ambient-motion-toggle" type="button" hidden data-label-running="Pausar movimiento ambiental" data-label-paused="Reanudar movimiento ambiental">
+          <span class="ambient-motion-indicator" aria-hidden="true"></span>
+          <span data-motion-label>Pausar movimiento ambiental</span>
+        </button>
       </div>
       <aside class="hero-panel" aria-label="Áreas de trabajo de ARVION DIGITAL SYSTEM">
         <span class="hero-panel-label">Lo que construimos</span>
@@ -108,6 +119,22 @@
   </section>
 
   <section class="content-section capabilities-section" id="capabilities" aria-labelledby="capabilities-title">
+    <svg class="capability-network" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <g class="capability-network-lines">
+        <path d="M90 110L270 220L420 120L580 240L780 120L920 280M270 220L220 450L430 560L580 240L760 450L920 280M420 120L430 560M90 110L220 450M780 120L760 450M220 450L760 450" />
+      </g>
+      <g class="capability-network-nodes">
+        <circle class="capability-node" data-x="0.09" data-y="0.16" cx="90" cy="110" r="4" />
+        <circle class="capability-node" data-x="0.27" data-y="0.31" cx="270" cy="220" r="4" />
+        <circle class="capability-node" data-x="0.42" data-y="0.17" cx="420" cy="120" r="4" />
+        <circle class="capability-node" data-x="0.58" data-y="0.34" cx="580" cy="240" r="4" />
+        <circle class="capability-node" data-x="0.78" data-y="0.17" cx="780" cy="120" r="4" />
+        <circle class="capability-node" data-x="0.92" data-y="0.4" cx="920" cy="280" r="4" />
+        <circle class="capability-node" data-x="0.22" data-y="0.64" cx="220" cy="450" r="4" />
+        <circle class="capability-node" data-x="0.43" data-y="0.8" cx="430" cy="560" r="4" />
+        <circle class="capability-node" data-x="0.76" data-y="0.64" cx="760" cy="450" r="4" />
+      </g>
+    </svg>
     <div class="section-shell">
       <div class="section-intro">
         <span class="section-kicker">Capacidades</span>
@@ -520,7 +547,11 @@
         <h2 id="approach-title">La solución depende del problema.</h2>
       </div>
       <div class="approach-copy">
-        <p>Cuando una necesidad encaja con un producto propio, ofrecemos esa solución. Cuando el flujo requiere algo específico, desarrollamos software para el cliente. La inteligencia artificial y la integración tecnológica forman parte de las capacidades disponibles para cada caso.</p>
+        <ol class="approach-steps">
+          <li><span class="approach-step-number" aria-hidden="true">01</span><div><h3>Entender la necesidad</h3><p>Partimos de una necesidad concreta del negocio.</p></div></li>
+          <li><span class="approach-step-number" aria-hidden="true">02</span><div><h3>Elegir la solución</h3><p>Un producto propio cuando encaja; desarrollo a medida cuando el flujo lo requiere.</p></div></li>
+          <li><span class="approach-step-number" aria-hidden="true">03</span><div><h3>Conectar lo que aporta valor</h3><p>IA e integración tecnológica según las necesidades del proyecto.</p></div></li>
+        </ol>
         <a class="text-link" href="#contact">Cuéntanos qué necesitas <span aria-hidden="true">→</span></a>
       </div>
     </div>
@@ -538,5 +569,6 @@
   <p>Fundada por Maykel Chapman y Reinier Lugo.</p>
   <a href="mailto:maykelchapmancardoso@gmail.com">maykelchapmancardoso@gmail.com</a>
 </footer>
+<script src="effects.js" defer></script>
 </body>
 </html>
